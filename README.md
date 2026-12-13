@@ -10,7 +10,7 @@ Enjoy the classic Snake experience with a clean interface, smooth gameplay, swip
 
 ### Download APK
 
-[⬇️ Download Snake Game APK] GitHub Release Page
+[⬇️ Download Snake Game APK] sha256:56f472583f29fe7016b74f8c13dab163541e778d757fe2a160354f2acd345b23
 
 1. Open the download link.
 2. Download the latest `.apk` file.
