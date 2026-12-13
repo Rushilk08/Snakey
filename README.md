@@ -63,18 +63,3 @@ To run the project locally:
 3. Wait for Gradle Sync to complete.
 4. Connect an Android device or start an emulator.
 5. Click **Run**.
-
-## Build Your Own APK
-
-In Android Studio:
-
-1. Open **Build**.
-2. Select **Build Bundle(s) / APK(s)**.
-3. Click **Build APK(s)**.
-4. Find the generated APK at:
-
-`app/build/outputs/apk/debug/app-debug.apk`
-
-## 📄 License
-
-Add your chosen license here if you intend to distribute the project publicly.
